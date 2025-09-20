@@ -1,0 +1,22 @@
+{
+  "name": "first-repo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HaritMishra2003/FIRST-repo.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/HaritMishra2003/FIRST-repo/issues"
+  },
+  "homepage": "https://github.com/HaritMishra2003/FIRST-repo#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
